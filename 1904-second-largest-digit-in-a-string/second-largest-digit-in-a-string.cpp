@@ -1,7 +1,7 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        map<int,int>mpp;
+        unordered_map<int,int>mpp;
         for(char ch:s){
             if(ch>=48 && ch<=57){
                mpp[ch-48]++;
